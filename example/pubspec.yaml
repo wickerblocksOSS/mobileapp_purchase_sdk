@@ -1,0 +1,14 @@
+name: mobileapp_purchase_sdk_example
+description: Check the Mobile App Purchase SDK plugin connection on Android and iOS.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+  flutter: '>=3.44.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  mobileapp_purchase_sdk:
+    path: ../
+flutter:
+  uses-material-design: true

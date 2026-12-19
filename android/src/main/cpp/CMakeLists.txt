@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18)
+project(wb_purchase_kem LANGUAGES C)
+add_library(wb_purchase_kem SHARED PurchaseKEM.c)
+target_compile_definitions(wb_purchase_kem PRIVATE WB_JNI)
+target_link_options(wb_purchase_kem PRIVATE "-Wl,-z,max-page-size=16384")

@@ -1,0 +1,29 @@
+name: mobileapp_purchase_sdk
+description: Flutter in-app purchases for Android and iOS with Google Play Billing
+  and StoreKit 2. Query prices, start checkout and restore purchases.
+version: 1.0.0
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+  flutter: '>=3.44.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.6
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.storepurchases.android
+        pluginClass: StorePurchasesAndroidPlugin
+        dartPluginClass: StorePurchasesAndroid
+      ios:
+        pluginClass: StorePurchasesIosPlugin
+        dartPluginClass: StorePurchasesIos
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+topics:
+- in-app-purchase
+- payments
+- storekit
+- google-play

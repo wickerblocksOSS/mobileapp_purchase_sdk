@@ -1,0 +1,1 @@
+-keep class dev.storepurchases.android.PurchaseKEM { *; }

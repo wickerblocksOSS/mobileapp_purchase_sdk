@@ -1,0 +1,33 @@
+# Dart and Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+/pubspec.lock
+# Local IDE and OS files
+.idea/
+*.iml
+.DS_Store
+# Native build and machine-specific configuration
+.gradle/
+.cxx/
+local.properties
+Pods/
+.symlinks/
+ephemeral/
+Generated.xcconfig
+flutter_export_environment.sh
+GeneratedPluginRegistrant.*
+xcuserdata/
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+key.properties
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
